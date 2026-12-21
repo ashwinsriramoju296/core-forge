@@ -1,3 +1,7 @@
+# core-forge
+
+EU rebrand of `open5gs/open5gs`. License: AGPL-3.0.
+
 <p align="center"><a href="https://open5gs.org" target="_blank" rel="noopener noreferrer"><img width="100" src="https://open5gs.org/assets/img/open5gs-logo-only.png" alt="Open5GS logo"></a></p>
 
 ## Getting Started
@@ -18,7 +22,8 @@ If you find Open5GS useful for work, please consider supporting this Open Source
 
 - Problem with Open5GS can be filed as [issues](https://github.com/open5gs/open5gs/issues) in this repository.
 - Other topics related to this project are happening on the [discussions](https://github.com/open5gs/open5gs/discussions).
-- Voice and text chat are available in Open5GS's [Discord](https://discordapp.com/) workspace. Use [this link](https://discord.gg/GreNkuc) to get started.
+- Voice and text chat are available in Open5GS's [Discord](https://discordapp.com/) workspace. Use [this link](https://discord.gg/GreNkuc)
+to get started.
 
 ## Contributing
 
