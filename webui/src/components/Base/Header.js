@@ -28,41 +28,17 @@ const Title = styled.div`
   margin: 0 0.5rem;
 
   font-size: 1.5rem;
-  font-family: 'Ubuntu', sans-serif;
 `;
 
-const Thumbnail = styled.div`
-  padding: 1rem 0;
-
-  position: absolute;
-  right: 2rem;
-
-  cursor: pointer;
-`;
-
-const propTypes = {
-  onSidebarToggle: PropTypes.func.isRequired,
-  onLogoutRequest: PropTypes.func.isRequired
+export default function Header() {
+  return (
+    <Wrapper>
+      <Menu onClick={this.handleMenuClick}>
+        <MenuIcon />
+      </Menu>
+      <Title>
+        EU 5G Core
+      </Title>
+    </Wrapper>
+  );
 }
-
-const Header = ({ onSidebarToggle, onLogoutRequest }) => (
-  <Wrapper>
-    <Menu onClick={onSidebarToggle}>
-      <MenuIcon/>
-    </Menu>
-    <Title>
-      Open5GS
-    </Title>
-    <Thumbnail onClick={onLogoutRequest}>
-      <Tooltip bottom content='Logout' width="60px">
-        <CircleIcon size="2rem" background={oc['pink'][4]}>
-          <PersonIcon/>
-        </CircleIcon>
-      </Tooltip>
-    </Thumbnail>
-  </Wrapper>
-)
-
-Header.propTypes = propTypes;
-
-export default Header;
